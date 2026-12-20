@@ -1,0 +1,375 @@
+{
+  "labels": [
+    "joy",
+    "sadness",
+    "anger",
+    "fear",
+    "surprise",
+    "love",
+    "neutral"
+  ],
+  "dataset_sizes": {
+    "train": 40814,
+    "test_full": 5109,
+    "eval_sample": 600
+  },
+  "timings_sec": {
+    "baseline_train": 5.46,
+    "baseline_eval": 0.01,
+    "transformer_eval": 7.85
+  },
+  "baseline_full_test": {
+    "accuracy": 0.5974,
+    "precision_macro": 0.5618,
+    "recall_macro": 0.5892,
+    "f1_macro": 0.5726,
+    "precision_weighted": 0.6095,
+    "recall_weighted": 0.5974,
+    "f1_weighted": 0.6017,
+    "confusion_matrix": [
+      [
+        385,
+        20,
+        18,
+        8,
+        33,
+        55,
+        68
+      ],
+      [
+        13,
+        162,
+        38,
+        3,
+        27,
+        18,
+        56
+      ],
+      [
+        25,
+        48,
+        414,
+        15,
+        64,
+        33,
+        188
+      ],
+      [
+        0,
+        9,
+        9,
+        57,
+        4,
+        1,
+        10
+      ],
+      [
+        23,
+        30,
+        47,
+        6,
+        301,
+        26,
+        140
+      ],
+      [
+        94,
+        28,
+        52,
+        7,
+        56,
+        782,
+        130
+      ],
+      [
+        48,
+        86,
+        229,
+        19,
+        193,
+        80,
+        951
+      ]
+    ],
+    "per_class": {
+      "joy": {
+        "precision": 0.6548,
+        "recall": 0.6559,
+        "f1": 0.6553,
+        "support": 587
+      },
+      "sadness": {
+        "precision": 0.423,
+        "recall": 0.511,
+        "f1": 0.4629,
+        "support": 317
+      },
+      "anger": {
+        "precision": 0.513,
+        "recall": 0.526,
+        "f1": 0.5194,
+        "support": 787
+      },
+      "fear": {
+        "precision": 0.4957,
+        "recall": 0.6333,
+        "f1": 0.5561,
+        "support": 90
+      },
+      "surprise": {
+        "precision": 0.444,
+        "recall": 0.5253,
+        "f1": 0.4812,
+        "support": 573
+      },
+      "love": {
+        "precision": 0.7859,
+        "recall": 0.6806,
+        "f1": 0.7295,
+        "support": 1149
+      },
+      "neutral": {
+        "precision": 0.6163,
+        "recall": 0.5922,
+        "f1": 0.604,
+        "support": 1606
+      }
+    }
+  },
+  "baseline_eval_sample": {
+    "accuracy": 0.61,
+    "precision_macro": 0.5267,
+    "recall_macro": 0.5714,
+    "f1_macro": 0.5425,
+    "precision_weighted": 0.6229,
+    "recall_weighted": 0.61,
+    "f1_weighted": 0.614,
+    "confusion_matrix": [
+      [
+        48,
+        3,
+        1,
+        1,
+        5,
+        3,
+        3
+      ],
+      [
+        2,
+        16,
+        5,
+        2,
+        1,
+        3,
+        9
+      ],
+      [
+        2,
+        8,
+        51,
+        0,
+        8,
+        5,
+        23
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        4,
+        0,
+        37,
+        4,
+        15
+      ],
+      [
+        10,
+        0,
+        4,
+        3,
+        5,
+        88,
+        10
+      ],
+      [
+        8,
+        12,
+        34,
+        2,
+        22,
+        11,
+        124
+      ]
+    ],
+    "per_class": {
+      "joy": {
+        "precision": 0.6857,
+        "recall": 0.75,
+        "f1": 0.7164,
+        "support": 64
+      },
+      "sadness": {
+        "precision": 0.381,
+        "recall": 0.4211,
+        "f1": 0.4,
+        "support": 38
+      },
+      "anger": {
+        "precision": 0.51,
+        "recall": 0.5258,
+        "f1": 0.5178,
+        "support": 97
+      },
+      "fear": {
+        "precision": 0.2,
+        "recall": 0.4,
+        "f1": 0.2667,
+        "support": 5
+      },
+      "surprise": {
+        "precision": 0.4684,
+        "recall": 0.5873,
+        "f1": 0.5211,
+        "support": 63
+      },
+      "love": {
+        "precision": 0.7719,
+        "recall": 0.7333,
+        "f1": 0.7521,
+        "support": 120
+      },
+      "neutral": {
+        "precision": 0.6703,
+        "recall": 0.5822,
+        "f1": 0.6231,
+        "support": 213
+      }
+    }
+  },
+  "transformer_eval_sample": {
+    "accuracy": 0.4517,
+    "precision_macro": 0.4502,
+    "recall_macro": 0.4611,
+    "f1_macro": 0.4029,
+    "precision_weighted": 0.524,
+    "recall_weighted": 0.4517,
+    "f1_weighted": 0.4296,
+    "confusion_matrix": [
+      [
+        26,
+        1,
+        4,
+        0,
+        10,
+        2,
+        21
+      ],
+      [
+        1,
+        17,
+        12,
+        3,
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        63,
+        1,
+        6,
+        1,
+        22
+      ],
+      [
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        5,
+        1,
+        28,
+        0,
+        27
+      ],
+      [
+        43,
+        7,
+        7,
+        3,
+        11,
+        14,
+        35
+      ],
+      [
+        10,
+        9,
+        48,
+        1,
+        25,
+        0,
+        120
+      ]
+    ],
+    "per_class": {
+      "joy": {
+        "precision": 0.3171,
+        "recall": 0.4062,
+        "f1": 0.3562,
+        "support": 64
+      },
+      "sadness": {
+        "precision": 0.4474,
+        "recall": 0.4474,
+        "f1": 0.4474,
+        "support": 38
+      },
+      "anger": {
+        "precision": 0.45,
+        "recall": 0.6495,
+        "f1": 0.5316,
+        "support": 97
+      },
+      "fear": {
+        "precision": 0.25,
+        "recall": 0.6,
+        "f1": 0.3529,
+        "support": 5
+      },
+      "surprise": {
+        "precision": 0.3373,
+        "recall": 0.4444,
+        "f1": 0.3836,
+        "support": 63
+      },
+      "love": {
+        "precision": 0.8235,
+        "recall": 0.1167,
+        "f1": 0.2044,
+        "support": 120
+      },
+      "neutral": {
+        "precision": 0.5263,
+        "recall": 0.5634,
+        "f1": 0.5442,
+        "support": 213
+      }
+    }
+  }
+}
